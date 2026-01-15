@@ -7,8 +7,8 @@ from html import escape  # <-- shu qatorda qo‘shiladi
 # =========================
 # CONFIG
 # =========================
-TOKEN = "8411534123:AAFDCOgDQHoBuwmtKQ2QKvEQ8ApJGElpchY"
-ADMIN_ID = 8066401832
+TOKEN = os.environ.get("BOT_TOKEN")
+ADMIN_ID = int(os.environ.get("ADMIN_ID"))
 WEB_APP_URL = "https://bxpoff.netlify.app/"
 
 bot = TeleBot(TOKEN, parse_mode="HTML")
@@ -750,3 +750,4 @@ def callbacks(call):
 # =========================
 print("🤖 Bot ishga tushdi...")
 bot.infinity_polling()
+
